@@ -1,0 +1,234 @@
+/* Footer */
+.site-footer {
+    background: #000000;
+    color: #ffffff;
+    padding: 0;
+    margin-top: 0;
+}
+
+.footer-content {
+    padding: 60px 20px 40px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.footer-wrapper {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 2fr 1fr 1.5fr;
+    gap: 50px;
+}
+
+.footer-brand {
+    padding-right: 30px;
+}
+
+.footer-logo {
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+    margin-bottom: 20px;
+}
+
+.footer-trophy {
+    font-size: 2rem;
+}
+
+.footer-title {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 1.5rem;
+    font-weight: 400;
+    color: #fff;
+    margin: 0;
+    letter-spacing: 0.05em;
+}
+
+.footer-year {
+    background-color: #ffd700;
+    color: #000;
+    padding: 0.1rem 0.5rem;
+    border-radius: 4px;
+}
+
+.footer-description {
+    color: #a0a0a0;
+    font-size: 0.95rem;
+    line-height: 1.6;
+    margin: 0 0 25px 0;
+}
+
+.footer-countries {
+    display: flex;
+    gap: 15px;
+}
+
+.footer-flag {
+    font-size: 2rem;
+    opacity: 0.8;
+    transition: opacity 0.3s ease;
+}
+
+.footer-flag:hover {
+    opacity: 1;
+}
+
+/* Footer Sections */
+.footer-section {
+    display: flex;
+    flex-direction: column;
+}
+
+.footer-section-title {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 1.3rem;
+    font-weight: 400;
+    color: #fff;
+    margin: 0 0 20px 0;
+    letter-spacing: 0.05em;
+}
+
+.footer-links {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.footer-links li {
+    margin: 0;
+}
+
+.footer-links a {
+    color: #a0a0a0;
+    text-decoration: none;
+    font-size: 0.95rem;
+    transition: color 0.3s ease;
+    display: inline-block;
+}
+
+.footer-links a:hover {
+    color: #ffd700;
+}
+
+.footer-dates {
+    gap: 15px;
+}
+
+.footer-event {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    padding: 15px 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.footer-event:last-child {
+    border-bottom: none;
+}
+
+.event-label {
+    font-size: 0.85rem;
+    color: #666;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    font-weight: 600;
+}
+
+.event-date {
+    font-size: 1.1rem;
+    color: #ffd700;
+    font-weight: 700;
+}
+
+.footer-bottom {
+    background: #000000;
+    padding: 25px 20px;
+}
+
+.footer-bottom-wrapper {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer-copyright {
+    color: #666;
+    font-size: 0.9rem;
+    margin: 0;
+}
+
+.footer-bottom-links {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.footer-bottom-links a {
+    color: #666;
+    text-decoration: none;
+    font-size: 0.9rem;
+    transition: color 0.3s ease;
+}
+
+.footer-bottom-links a:hover {
+    color: #ffd700;
+}
+
+.footer-bottom-links .separator {
+    color: #333;
+    font-size: 0.9rem;
+}
+
+@media (max-width: 968px) {
+    .footer-wrapper {
+        grid-template-columns: 1fr 1fr;
+        gap: 40px;
+    }
+
+    .footer-brand {
+        grid-column: 1 / -1;
+        padding-right: 0;
+    }
+
+    .footer-bottom-wrapper {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+
+    .footer-bottom-links {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}
+
+@media (max-width: 600px) {
+    .footer-content {
+        padding: 40px 15px 30px;
+    }
+
+    .footer-wrapper {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .footer-title {
+        font-size: 1.3rem;
+    }
+
+    .footer-section-title {
+        font-size: 1.1rem;
+    }
+
+    .footer-trophy {
+        font-size: 1.5rem;
+    }
+
+    .footer-flag {
+        font-size: 1.5rem;
+    }
+}

@@ -1,0 +1,112 @@
+html, body {
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+body {
+    padding-top: 70px !important;
+}
+
+body.admin-bar {
+    padding-top: 102px !important;
+}
+
+.site-header {
+    background-color: #fff !important;
+    padding: 0.8rem 0 !important;
+    border-bottom: 1px solid #e0e0e0 !important;
+    position: fixed !important;
+    top: 0 !important;
+    left: 0 !important;
+    right: 0 !important;
+    width: 100vw !important;
+    max-width: 100vw !important;
+    z-index: 1000 !important;
+    margin: 0 !important;
+    box-sizing: border-box !important;
+}
+
+body.admin-bar .site-header {
+    top: 32px !important;
+}
+
+.header-container {
+    max-width: 1400px !important;
+    width: 100% !important;
+    margin: 0 auto !important;
+    padding: 0 3rem !important;
+    display: flex !important;
+    justify-content: space-between !important;
+    align-items: center !important;
+    box-sizing: border-box !important;
+}
+
+.site-branding {
+    display: flex !important;
+    align-items: center !important;
+    gap: 0.6rem !important;
+    margin: 0 !important;
+}
+
+.trophy-icon {
+    font-size: 2rem !important;
+}
+
+.site-title {
+    font-size: 1.5rem !important;
+    font-weight: 400 !important;
+    color: #000 !important;
+    margin: 0 !important;
+    letter-spacing: 0.05em !important;
+}
+
+.site-title .year-highlight {
+    background-color: #ffd700 !important;
+    padding: 0.1rem 0.5rem !important;
+    border-radius: 4px !important;
+}
+
+.site-branding .site-description {
+    display: none !important;
+}
+
+.main-navigation {
+    margin: 0 !important;
+    display: block !important;
+    width: auto !important;
+    position: static !important;
+}
+
+.main-navigation .nav-menu {
+    display: flex !important;
+    list-style: none !important;
+    gap: 3rem !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    position: static !important;
+}
+
+.main-navigation .nav-menu li {
+    margin: 0 !important;
+    float: none !important;
+    position: static !important;
+}
+
+.main-navigation .nav-menu a {
+    color: #000 !important;
+    text-decoration: none !important;
+    font-size: 1rem !important;
+    font-weight: 400 !important;
+    transition: color 0.2s ease !important;
+    display: inline-block !important;
+    font-family: 'Inter', sans-serif !important;
+    padding: 0 !important;
+}
+
+.main-navigation .nav-menu a:hover {
+    color: #666 !important;
+}
+
+.menu-toggle {
+    display: none !important;
+}

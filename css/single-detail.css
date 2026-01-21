@@ -1,0 +1,538 @@
+
+.joueur-hero,
+.pays-hero {
+    background: #000000;
+    padding: 80px 20px;
+    position: relative;
+    overflow: hidden;
+}
+
+.joueur-hero-content,
+.pays-hero-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    gap: 60px;
+    align-items: center;
+}
+
+.joueur-hero-image {
+    flex: 0 0 400px;
+    height: 500px;
+    border-radius: 20px;
+    overflow: hidden;
+    border: 3px solid rgb(255, 215, 0);
+    box-shadow: 0 10px 40px rgba(255, 215, 0, 0.3);
+}
+
+.joueur-hero-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center top;
+}
+
+.joueur-hero-info,
+.pays-hero-info {
+    flex: 1;
+    color: #ffffff;
+}
+
+.joueur-flag,
+.pays-flag-large {
+    font-size: 60px;
+    margin-bottom: 20px;
+}
+
+.joueur-title,
+.pays-title {
+    font-size: 4rem;
+    font-weight: 900;
+    color: #ffffff;
+    margin: 0 0 20px 0;
+    letter-spacing: -0.02em;
+}
+
+.joueur-quick-stats,
+.pays-quick-stats {
+    display: flex;
+    gap: 30px;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+}
+
+.stat-item {
+    font-size: 1.2rem;
+    color: rgb(255, 215, 0);
+    font-weight: 600;
+}
+
+.joueur-club {
+    font-size: 1.3rem;
+    color: #ffffff;
+    margin: 20px 0 0 0;
+}
+
+.joueur-content-wrapper,
+.pays-content-wrapper {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 80px 20px;
+}
+
+.joueur-main-content,
+.pays-main-content {
+    background: #ffffff;
+}
+
+.joueur-bio,
+.joueur-stats-section,
+.pays-description,
+.pays-history,
+.pays-info-section,
+.pays-players {
+    margin-bottom: 60px;
+}
+
+.joueur-bio h2,
+.joueur-stats-section h2,
+.pays-history h2,
+.pays-info-section h2,
+.pays-players h2 {
+    font-size: 2.5rem;
+    font-weight: 800;
+    color: #000;
+    margin: 0 0 30px 0;
+    padding-bottom: 15px;
+    border-bottom: 3px solid rgb(255, 215, 0);
+}
+
+.bio-text,
+.history-text,
+.pays-description p {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: #333;
+}
+
+.stats-grid,
+.info-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+}
+
+.stat-box,
+.info-box {
+    background: #f8f8f8;
+    padding: 30px;
+    border-radius: 15px;
+    border: 2px solid #e0e0e0;
+    transition: all 0.3s ease;
+}
+
+.stat-box:hover,
+.info-box:hover {
+    border-color: rgb(255, 215, 0);
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(255, 215, 0, 0.2);
+}
+
+.stat-label,
+.info-label {
+    display: block;
+    font-size: 0.85rem;
+    color: #666;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    margin-bottom: 10px;
+    font-weight: 600;
+}
+
+.stat-value,
+.info-value {
+    display: block;
+    font-size: 1.8rem;
+    font-weight: 800;
+    color: #000;
+}
+
+.joueurs-grid-small {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+.joueur-card-small {
+    background: #ffffff;
+    border: 2px solid #e0e0e0;
+    border-radius: 15px;
+    overflow: hidden;
+    transition: all 0.3s ease;
+    text-decoration: none;
+    display: block;
+}
+
+.joueur-card-small:hover {
+    border-color: rgb(255, 215, 0);
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(255, 215, 0, 0.2);
+}
+
+.joueur-thumb {
+    width: 100%;
+    height: 250px;
+    overflow: hidden;
+}
+
+.joueur-thumb img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center top;
+    transition: transform 0.3s ease;
+}
+
+.joueur-card-small:hover .joueur-thumb img {
+    transform: scale(1.1);
+}
+
+.joueur-info-small {
+    padding: 20px;
+    text-align: center;
+}
+
+.joueur-info-small h3 {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: #000;
+    margin: 0 0 5px 0;
+}
+
+.joueur-info-small p {
+    font-size: 0.9rem;
+    color: #666;
+    margin: 0;
+}
+
+.back-link-wrapper {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px 60px 20px;
+}
+
+.back-link {
+    display: inline-block;
+    padding: 15px 35px;
+    background: rgb(255, 215, 0);
+    color: #000 !important;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 1rem;
+    border-radius: 30px;
+    transition: all 0.3s ease;
+    letter-spacing: 0.05em;
+}
+
+.back-link:visited,
+.back-link:active,
+.back-link:focus {
+    color: #000 !important;
+}
+
+.back-link:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 30px rgba(255, 215, 0, 0.4);
+    color: #000 !important;
+}
+
+@media (max-width: 968px) {
+    .joueur-hero-content,
+    .pays-hero-content {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .joueur-hero-image {
+        flex: 0 0 auto;
+        width: 100%;
+        max-width: 350px;
+        height: 400px;
+    }
+
+    .joueur-title,
+    .pays-title {
+        font-size: 2.5rem;
+    }
+
+    .joueur-flag,
+    .pays-flag-large {
+        font-size: 40px;
+    }
+
+    .stat-item {
+        font-size: 1rem;
+    }
+
+    .joueur-content-wrapper,
+    .pays-content-wrapper {
+        padding: 40px 20px;
+    }
+
+    .joueur-bio h2,
+    .joueur-stats-section h2,
+    .pays-history h2,
+    .pays-info-section h2,
+    .pays-players h2 {
+        font-size: 2rem;
+    }
+
+    .stats-grid,
+    .info-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .joueurs-grid-small {
+        grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+        gap: 15px;
+    }
+
+    .joueur-thumb {
+        height: 200px;
+    }
+}
+
+/* === Styles spécifiques pour les Équipes === */
+
+.equipe-hero {
+    background: linear-gradient(135deg, #000000 0%, #1a1a1a 100%);
+    padding: 80px 20px;
+    position: relative;
+    overflow: hidden;
+}
+
+.equipe-hero::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background:
+        radial-gradient(circle at 20% 50%, rgba(255, 215, 0, 0.1) 0%, transparent 50%),
+        radial-gradient(circle at 80% 80%, rgba(255, 215, 0, 0.05) 0%, transparent 50%);
+    pointer-events: none;
+}
+
+.equipe-hero-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    gap: 60px;
+    align-items: center;
+    position: relative;
+    z-index: 1;
+}
+
+.equipe-hero-image {
+    flex: 0 0 350px;
+    height: 350px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.equipe-hero-image img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+    filter: drop-shadow(0 10px 40px rgba(255, 215, 0, 0.3));
+}
+
+.equipe-hero-info {
+    flex: 1;
+    color: #ffffff;
+}
+
+.equipe-groupe-badge {
+    display: inline-block;
+    padding: 10px 25px;
+    background: rgb(255, 215, 0);
+    color: #000;
+    font-size: 0.9rem;
+    font-weight: 800;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    border-radius: 25px;
+    margin-bottom: 25px;
+}
+
+.equipe-title {
+    font-size: 4.5rem;
+    font-weight: 900;
+    color: #ffffff;
+    margin: 0;
+    letter-spacing: -0.02em;
+    text-transform: uppercase;
+}
+
+.equipe-content-wrapper {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 80px 20px;
+}
+
+.equipe-main-content {
+    background: #ffffff;
+}
+
+.equipe-description {
+    margin-bottom: 60px;
+}
+
+.equipe-description h2 {
+    font-size: 2.5rem;
+    font-weight: 800;
+    color: #000;
+    margin: 0 0 30px 0;
+    padding-bottom: 15px;
+    border-bottom: 3px solid rgb(255, 215, 0);
+}
+
+.description-text {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: #333;
+}
+
+.equipe-joueurs-section {
+    margin-top: 60px;
+}
+
+.equipe-joueurs-section h2 {
+    font-size: 2.5rem;
+    font-weight: 800;
+    color: #000;
+    margin: 0 0 40px 0;
+    padding-bottom: 15px;
+    border-bottom: 3px solid rgb(255, 215, 0);
+}
+
+.joueurs-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 25px;
+}
+
+.joueur-card {
+    background: #ffffff;
+    border: 2px solid #e0e0e0;
+    border-radius: 20px;
+    overflow: hidden;
+    transition: all 0.3s ease;
+    text-decoration: none;
+    display: block;
+}
+
+.joueur-card:hover {
+    border-color: rgb(255, 215, 0);
+    transform: translateY(-8px);
+    box-shadow: 0 15px 40px rgba(255, 215, 0, 0.25);
+}
+
+.joueur-card-image {
+    width: 100%;
+    height: 280px;
+    overflow: hidden;
+    background: #f8f8f8;
+}
+
+.joueur-card-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center top;
+    transition: transform 0.3s ease;
+}
+
+.joueur-card:hover .joueur-card-image img {
+    transform: scale(1.1);
+}
+
+.joueur-card-info {
+    padding: 25px 20px;
+    text-align: center;
+    position: relative;
+}
+
+.joueur-numero {
+    position: absolute;
+    top: -20px;
+    right: 15px;
+    background: rgb(255, 215, 0);
+    color: #000;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1rem;
+    font-weight: 800;
+    box-shadow: 0 4px 15px rgba(255, 215, 0, 0.4);
+}
+
+.joueur-nom {
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: #000;
+    margin: 0 0 8px 0;
+}
+
+.joueur-poste {
+    font-size: 0.95rem;
+    color: #666;
+    margin: 0;
+    font-weight: 500;
+}
+
+@media (max-width: 968px) {
+    .equipe-hero-content {
+        flex-direction: column;
+        gap: 40px;
+        text-align: center;
+    }
+
+    .equipe-hero-image {
+        flex: 0 0 auto;
+        width: 100%;
+        max-width: 300px;
+        height: 300px;
+    }
+
+    .equipe-title {
+        font-size: 2.8rem;
+    }
+
+    .equipe-content-wrapper {
+        padding: 40px 20px;
+    }
+
+    .equipe-description h2,
+    .equipe-joueurs-section h2 {
+        font-size: 2rem;
+    }
+
+    .joueurs-grid {
+        grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+        gap: 20px;
+    }
+
+    .joueur-card-image {
+        height: 220px;
+    }
+
+    .joueur-nom {
+        font-size: 1.1rem;
+    }
+}

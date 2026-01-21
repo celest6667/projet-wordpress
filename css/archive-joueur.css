@@ -1,0 +1,170 @@
+/**
+ * Styles pour la page archive des joueurs
+ * Affichage en grille des cards de joueurs
+ */
+
+/* En-tête de la page */
+.page-header {
+    text-align: center;
+    padding: 3rem 1rem 2rem;
+    background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%);
+    color: white;
+    margin-bottom: 3rem;
+    border-radius: 8px;
+}
+
+.page-header .page-title {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin: 0;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* Grille de joueurs */
+.joueurs-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 2rem;
+    padding: 0 1rem 3rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Card de joueur */
+.joueur-card {
+    background: #ffffff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.joueur-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.15);
+}
+
+.joueur-card-link {
+    text-decoration: none;
+    color: inherit;
+    display: block;
+}
+
+/* Photo du joueur */
+.joueur-card .joueur-photo {
+    width: 100%;
+    height: 320px;
+    overflow: hidden;
+    background-color: #f3f4f6;
+    position: relative;
+}
+
+.joueur-card .joueur-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center top;
+    transition: transform 0.3s ease;
+}
+
+.joueur-card:hover .joueur-photo img {
+    transform: scale(1.05);
+}
+
+/* Informations du joueur */
+.joueur-info {
+    padding: 1.5rem;
+    background: white;
+}
+
+.joueur-nom {
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin: 0 0 0.5rem 0;
+    color: #1e3a8a;
+    line-height: 1.3;
+}
+
+.joueur-pays {
+    font-size: 1rem;
+    color: #3b82f6;
+    font-weight: 600;
+    margin: 0.5rem 0;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.joueur-poste {
+    font-size: 0.95rem;
+    color: #6b7280;
+    margin: 0.5rem 0 0 0;
+    font-style: italic;
+}
+
+/* Navigation des posts */
+.posts-navigation {
+    margin-top: 3rem;
+    padding: 2rem 1rem;
+    text-align: center;
+}
+
+/* Responsive Design */
+
+/* Tablettes */
+@media screen and (max-width: 768px) {
+    .page-header .page-title {
+        font-size: 2rem;
+    }
+
+    .joueurs-grid {
+        grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+        gap: 1.5rem;
+    }
+
+    .joueur-card .joueur-photo {
+        height: 280px;
+    }
+
+    .joueur-nom {
+        font-size: 1.3rem;
+    }
+}
+
+/* Mobiles */
+@media screen and (max-width: 480px) {
+    .page-header {
+        padding: 2rem 1rem 1.5rem;
+        margin-bottom: 2rem;
+    }
+
+    .page-header .page-title {
+        font-size: 1.5rem;
+    }
+
+    .joueurs-grid {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+        padding: 0 0.5rem 2rem;
+    }
+
+    .joueur-card .joueur-photo {
+        height: 350px;
+    }
+
+    .joueur-info {
+        padding: 1.25rem;
+    }
+
+    .joueur-nom {
+        font-size: 1.25rem;
+    }
+}
+
+/* Message aucun joueur */
+.site-main > p {
+    text-align: center;
+    font-size: 1.2rem;
+    color: #6b7280;
+    padding: 3rem 1rem;
+}
