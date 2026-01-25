@@ -260,6 +260,10 @@
     color: #ffd700;
     margin: 10px 0;
     font-weight: 700;
+    background: #000000;
+    padding: 8px 16px;
+    border-radius: 8px;
+    display: inline-block;
 }
 
 .country-cities {

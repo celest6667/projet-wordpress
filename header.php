@@ -35,8 +35,7 @@
 	<header id="masthead" class="site-header">
 		<div class="header-container">
 			<div class="site-branding">
-				<span class="trophy-icon">🏆</span>
-				<span class="site-title">FIFA WORLD CUP <span class="year-highlight">2026</span></span>
+				<img src="<?php echo get_template_directory_uri(); ?>/images/Capture%20d%E2%80%99%C3%A9cran%202026-01-25%20%C3%A0%2011.59.57.png" alt="InstantFoot Logo" class="site-logo">
 			</div>
 
 			<nav id="site-navigation" class="main-navigation">

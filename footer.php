@@ -17,8 +17,7 @@
 				<!-- Section Logo et Description -->
 				<div class="footer-section footer-brand">
 					<div class="footer-logo">
-						<span class="footer-trophy">🏆</span>
-						<h3 class="footer-title">FIFA WORLD CUP <span class="footer-year">2026</span></h3>
+						<img src="<?php echo get_template_directory_uri(); ?>/images/Capture%20d%E2%80%99%C3%A9cran%202026-01-25%20%C3%A0%2011.59.57.png" alt="InstantFoot Logo" class="footer-logo-img">
 					</div>
 					<p class="footer-description">
 						La plus grande compétition de football au monde se déroule aux États-Unis, au Canada et au Mexique.

@@ -26,28 +26,14 @@
 .footer-logo {
     display: flex;
     align-items: center;
-    gap: 0.8rem;
     margin-bottom: 20px;
 }
 
-.footer-trophy {
-    font-size: 2rem;
-}
-
-.footer-title {
-    font-family: 'Bebas Neue', sans-serif;
-    font-size: 1.5rem;
-    font-weight: 400;
-    color: #fff;
-    margin: 0;
-    letter-spacing: 0.05em;
-}
-
-.footer-year {
-    background-color: #ffd700;
-    color: #000;
-    padding: 0.1rem 0.5rem;
-    border-radius: 4px;
+.footer-logo-img {
+    height: 60px;
+    width: auto;
+    object-fit: contain;
+    display: block;
 }
 
 .footer-description {
@@ -216,16 +202,12 @@
         gap: 30px;
     }
 
-    .footer-title {
-        font-size: 1.3rem;
-    }
-
     .footer-section-title {
         font-size: 1.1rem;
     }
 
-    .footer-trophy {
-        font-size: 1.5rem;
+    .footer-logo-img {
+        height: 45px;
     }
 
     .footer-flag {

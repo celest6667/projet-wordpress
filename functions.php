@@ -150,7 +150,6 @@ function projet_wordpress_scripts() {
 		wp_enqueue_style( 'single-detail-style', get_template_directory_uri() . '/css/single-detail.css', array('projet-wordpress-style'), time() );
 	}
 
-	wp_enqueue_script( 'projet-wordpress-navigation', get_template_directory_uri() . '/js/navigation.js', array(), _S_VERSION, true );
 	wp_enqueue_script( 'smooth-scroll', get_template_directory_uri() . '/js/smooth-scroll.js', array(), time(), true );
 
 	if ( is_singular() && comments_open() && get_option( 'thread_comments' ) ) {
@@ -158,11 +157,6 @@ function projet_wordpress_scripts() {
 	}
 }
 add_action( 'wp_enqueue_scripts', 'projet_wordpress_scripts', 20 );
-
-/**
- * Implement the Custom Header feature.
- */
-require get_template_directory() . '/inc/custom-header.php';
 
 /**
  * Custom template tags for this theme.
@@ -173,16 +167,4 @@ require get_template_directory() . '/inc/template-tags.php';
  * Functions which enhance the theme by hooking into WordPress.
  */
 require get_template_directory() . '/inc/template-functions.php';
-
-/**
- * Customizer additions.
- */
-require get_template_directory() . '/inc/customizer.php';
-
-/**
- * Load Jetpack compatibility file.
- */
-if ( defined( 'JETPACK__VERSION' ) ) {
-	require get_template_directory() . '/inc/jetpack.php';
-}
 
